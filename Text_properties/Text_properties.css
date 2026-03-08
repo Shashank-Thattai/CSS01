@@ -1,0 +1,13 @@
+p{
+    text-decoration-style: solid;
+    text-decoration-line: line-through;
+    text-decoration-color: blue;
+    text-transform: uppercase;
+    text-align: center;
+}
+#attributes{
+    color: red;
+    line-height: 30px;
+    word-spacing: 100px;
+    letter-spacing: 10px;
+}

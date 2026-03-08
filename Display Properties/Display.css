@@ -1,0 +1,25 @@
+mainn{
+    height: 400px;
+    width: 400px;
+    border: solid;
+}
+#section1{
+    background-color: red;
+}
+#section2{
+    background-color: blue;
+}
+/*#section1{
+    visibility: hidden;
+    display: none;
+}
+main:hover #section1{
+    display:block;
+    visibility: none;
+
+}*/
+section{
+    display: inline;
+    display: block;
+    display: inline-block;
+}

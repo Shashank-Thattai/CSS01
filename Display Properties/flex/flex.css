@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 200px;
+    flex-wrap: wrap;
+}
+ul li:first-child{
+    color: blue;
+    background-color: red;
+    list-style: none;
+    padding: 25px;
+    /*margin: 10px;
+    padding: 25px;
+    position: absolute;
+    left: 100px;
+    top: 100px;*/
+}

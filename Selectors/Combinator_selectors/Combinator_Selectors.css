@@ -1,0 +1,15 @@
+p{
+    color:red;
+}
+section p{
+    color:blue;
+}
+article aside{
+    color:green;
+}
+aside+p{
+    color:rgb(169, 37, 162);
+}
+aside~p{
+    color:turquoise
+}

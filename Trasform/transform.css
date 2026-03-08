@@ -1,0 +1,82 @@
+#translate{
+    width: 100px;
+    height: 100px;
+    border: solid;
+    background-color: red;
+    transition-property:transform;
+    transition-duration: 5s;
+    transition-timing-function: ease-in;
+    transition-delay: .5s;
+  
+}
+#translate{
+    transform: translate(100px,20px);
+}
+#skew{
+    width: 100px;
+    height: 100px;
+    border: solid;
+    background-color: rgb(73, 212, 49);
+    margin-left: 500px;
+    transition-property:transform;
+    transition-duration: 5s;
+    transition-timing-function: ease-in;
+}
+#skew{
+    transform: skew(20deg,30deg);
+
+}
+#rotate{
+    width: 100px;
+    height: 100px;
+    border: solid;
+    background-color: rgb(134, 34, 216);
+    margin-left: 500px;
+    margin-top: 100px;
+    transition-property: transform;
+    transition-duration: 5s;
+    transition-timing-function: ease-in-out;
+
+}
+#rotate
+{
+    transform: rotate(300deg);
+
+}
+#scale{
+    width: 100px;
+    height: 100px;
+    border: solid;
+    background-color: rgb(134, 34, 216);
+    margin-left: 500px;
+    margin-top: 150px;
+transition-property: transform;
+transition-duration: 5s;
+transition-timing-function: ease-in;
+}
+#scale{
+    transform: scale(2);
+}
+
+
+/*Can make the transitions with or without the hover.*/
+
+
+
+/*
+#scale{
+    width: 100px;
+    height: 100px;
+    border: solid;
+    background-color: rgb(134, 34, 216);
+    margin-left: 500px;
+    margin-top: 150px;
+transition-property: transform;
+transition-duration: 5s;
+transition-timing-function: ease-in;
+}
+#scale:hover{
+    transform: scale(2);
+
+
+}*/

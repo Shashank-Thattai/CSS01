@@ -1,0 +1,15 @@
+main{
+    /*colors
+    :color name
+    rgb
+    rgba
+    hex
+    hsl
+    hsla*/
+    color: red;
+    color:rgb(123, 213, 54);
+    color: rgba(55, 67, 290, .1);
+    color: #d6d918;
+    color: hsl(360, 34%, 36%);
+    color: hsla(35, 77%, 45%, 0.7);
+}

@@ -1,0 +1,7 @@
+[type]{
+background-color: black;
+color: white;
+}
+[type ="text"]{
+    color: red;
+}

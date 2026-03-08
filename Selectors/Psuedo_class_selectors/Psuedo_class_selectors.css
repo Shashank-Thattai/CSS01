@@ -1,0 +1,19 @@
+#para1:hover{
+    color:blue;
+    transform: scale(1.5);
+}
+a:link{
+    color: yellow;
+}
+a:visited{
+    color: black;
+}
+a:active{
+    color: green;
+}
+#paras p:first-child{
+    color: blue;
+}
+#linksandpara:first-child{
+    color: green;
+}

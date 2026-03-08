@@ -1,0 +1,21 @@
+ul li::after{
+    content:" content";
+}
+ul li::before{
+    content:"before content ";
+}
+ul li::first-line{
+    color: blue;
+}
+p{
+    color:green;
+}
+p::first-line{
+    color: red;
+}
+p::first-letter{
+    font-size: 50px;
+}
+p::first-line::selection{
+    color: black;
+}

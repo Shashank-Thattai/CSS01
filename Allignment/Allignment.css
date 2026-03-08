@@ -1,0 +1,42 @@
+/*section{
+    height: 100px;
+    width: 100px;
+    position: relative;
+    border: solid;
+
+}
+section:first-child{
+    background-color: red;
+    position: absolute;
+    left: 500px;
+    top:400px;
+    
+}
+section{
+    position: fixed;
+    top:10px;
+}*/
+p{
+    line-height: 50px;
+}
+section{
+    height: 100px;
+    width: 100px;
+    border: solid rebeccapurple;
+    
+}
+section:first-child{
+    background-color: red;
+    position: absolute;
+    left:100px
+ 
+    
+  
+}
+section:nth-child(2)
+{
+    background-color: blue;
+    position: absolute;
+    top:50px
+    
+}

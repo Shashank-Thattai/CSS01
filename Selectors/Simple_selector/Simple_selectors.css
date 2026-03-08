@@ -1,0 +1,28 @@
+/*{
+    background-color: blue;
+}*/
+h1,h2,h3{
+    background-color: red;
+    border: solid blue;
+    width: 100px;
+    height: 100px;
+}
+p{
+    width: 100px;
+    height: 50px;
+    border: dashed yellow;
+    background-color: gray;
+}
+.navigation{
+    width: 1000px;
+    height: 1000px;
+    border: solid black;
+    background-color: violet;
+}
+#para1{
+    width: 150px;
+    height: 50px;
+    border: solid;
+    background-color: aqua;
+}
+

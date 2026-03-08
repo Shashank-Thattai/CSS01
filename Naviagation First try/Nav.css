@@ -1,0 +1,48 @@
+nav{
+    border: solid;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/*#logo{
+    border: solid red;
+}*/
+#navigation {
+    flex: 1;                 /* allow this area to expand */
+    display: flex;           /* make it flex so ul can stretch */
+  }
+  #logo{
+    flex:0.3;
+  }
+#navigation ul{
+    display: flex;
+    justify-content: space-around;
+    flex:1;
+    list-style: none;
+    /*s
+    border: solid blue;*/
+}
+#profile{
+    /*
+    border:solid green;
+    */
+    flex:.5;
+    display: flex;
+    justify-content: end;
+    margin-right: 10px;
+    
+
+}
+i{
+    font-size: 25px;
+}
+i:hover{
+    background-color: red;
+    color: blue;
+}
+#profile:hover{
+    background-color: red;
+    color: blue;
+
+}

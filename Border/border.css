@@ -1,0 +1,14 @@
+section{
+    border-style: solid;
+    padding: 50px;
+    border-top-width: 10px;
+    border-right-width: 20px;
+    border-left-width: 30px;
+    border-bottom-width: 100px;
+    border-radius: 50%;
+    border-spacing: 150px;
+}
+#table1{
+    border-spacing: 50px 100px;
+    border-collapse:separate;
+}

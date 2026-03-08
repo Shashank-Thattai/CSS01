@@ -1,0 +1,100 @@
+/*section{
+    width: 200px;
+    height: 200px;
+    border-color:red ;
+    border-style: solid;
+    border-radius: 50%;
+}
+/*section{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    animation: colorChange;
+    animation-duration: infinite;
+    animation-duration: 5s;
+
+}
+@keyframs colorChange{
+
+    from{
+        transform:translatey(50px)
+    }
+    to{
+        transform:traslateY(100px)
+    }
+}
+section{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}*/
+body{
+    background-color: black;
+}
+nav{
+    width: 200px;
+}
+#mainContainer{
+    height: 100px;
+    border: solid;
+}
+#first_block img{
+background-size: contain;
+width: 200px;
+}
+#first_block{
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    grid-template-rows: repeat(1,1fr);
+    width: 100px;
+    height: 25%;
+    border: solid;
+ 
+
+}
+aside{
+    border: solid yellow;
+    height: 100%;
+    width:200px;
+}
+#first_block aside:hover{
+    transform: scale(1.5);
+}
+
+
+.align_block_elemets{
+    border: blue;
+    border-style: solid;
+
+}
+.align_block_elemets button{
+    width: 70%;
+    height: 40%;
+    border-radius: 20%;
+}
+.align_block_elemets span{
+    color: white;
+    background-color: gray;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 5px;
+
+}
+.align_block_elemets p{
+    visibility: visible;
+    color:white;
+    font-size: 16px;
+
+}
+footer.align_block_elemets {
+    display: none; /* start hidden */
+}
+
+aside:hover footer.align_block_elemets {
+    display: block;
+    
+     /* show when parent aside is hovered */
+}
+
+
+

@@ -1,0 +1,57 @@
+
+main{
+    display:flex;
+}
+section{
+    width: 100px;
+    height: 100px;
+}
+
+main section:nth-child(1)
+{
+    border: solid;
+    background-color: red;
+    order:5 ;
+    flex-shrink:1;
+
+}
+main section:nth-child(2)
+{
+    border: solid;
+    background-color: blue;
+    order: 4;
+    flex-grow: 1.5;
+}
+main section:nth-child(3)
+{
+    border: solid;
+    background-color: violet;
+    order:3;
+    flex-grow: 1;
+}
+main section:nth-child(4)
+{
+    border: solid;
+    background-color: aqua;
+    order: 2;
+    flex-grow: .5;
+}
+main section:nth-child(5)
+{
+    border: solid;
+    background-color: rgb(83, 185, 60);
+    order: 1;
+    flex-grow: .25;
+}
+/*
+
+main :nth-child(1)
+{
+    border: solid;
+    background-color: red;
+}
+main:nth-child(2)
+{
+    background-color: blue;
+    border: solid;
+}*/

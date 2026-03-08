@@ -1,0 +1,11 @@
+section{
+    border: solid red;
+    width: 100vh;
+    height: 100%;
+    background-color: blue;
+background-image: url("../Border/Bolivia-Country-Flag.jpg");
+background-size: contain;
+background-position: center center;
+background-attachment: fixed;
+line-height: 40px;
+}
